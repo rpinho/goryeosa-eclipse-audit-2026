@@ -1,0 +1,691 @@
+{
+ "763BC_nominal": {
+  "Assur": 0.9498,
+  "Nineveh": 0.979,
+  "Kalhu": 0.9696,
+  "Guzana": 1.0121
+ },
+ "1358_jeolla": {
+  "Kaesong": 0.2211,
+  "Jeonju": 0.2546,
+  "Naju": 0.2657
+ },
+ "1322_kaesong_night": {
+  "mag_ignoring_horizon": 1.0052,
+  "sun_alt_deg": -19.1,
+  "local_mean_time_h": 18.4
+ },
+ "E_peninsula_grid": {
+  "box": "33.0-42.5N 124.5-130.5E step 0.5 deg",
+  "records": [
+   {
+    "rid": "G005",
+    "type": "clouded",
+    "date": "1019-10-01",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G007",
+    "type": "failed",
+    "date": "1024-06-09",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G008",
+    "type": "failed",
+    "date": "1024-12-04",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G009",
+    "type": "failed",
+    "date": "1025-11-23",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G014",
+    "type": "clouded",
+    "date": "1045-04-20",
+    "max_mag_grid": 0.1091,
+    "peak_at": [
+     42.5,
+     124.5
+    ],
+    "n_cells_visible": 78,
+    "n_cells": 260,
+    "visible_lat_range": [
+     39.0,
+     42.5
+    ],
+    "named_sites": {
+     "Kaesong": 0.0264,
+     "Ganghwa": 0.0231,
+     "Pyongyang": 0.0483,
+     "Uiju": 0.0739,
+     "Hamhung": 0.0528,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G020",
+    "type": "observed",
+    "date": "1060-01-06",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G025",
+    "type": "observed",
+    "date": "1076-03-08",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G026",
+    "type": "observed",
+    "date": "1079-07-01",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G031",
+    "type": "observed",
+    "date": "1106-12-27",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G032",
+    "type": "clouded",
+    "date": "1113-03-19",
+    "max_mag_grid": 0.1528,
+    "peak_at": [
+     42.5,
+     124.5
+    ],
+    "n_cells_visible": 71,
+    "n_cells": 260,
+    "visible_lat_range": [
+     39.5,
+     42.5
+    ],
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0338,
+     "Uiju": 0.0817,
+     "Hamhung": 0.0468,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G040",
+    "type": "observed",
+    "date": "1143-01-18",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G041",
+    "type": "failed",
+    "date": "1144-01-07",
+    "max_mag_grid": 0.2023,
+    "peak_at": [
+     33.0,
+     130.5
+    ],
+    "n_cells_visible": 75,
+    "n_cells": 260,
+    "visible_lat_range": [
+     33.0,
+     42.5
+    ],
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.1071,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G053",
+    "type": "observed",
+    "date": "1170-08-14",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G058",
+    "type": "observed",
+    "date": "1184-05-12",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G059",
+    "type": "observed",
+    "date": "1185-10-25",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G060",
+    "type": "observed",
+    "date": "1187-09-04",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G063",
+    "type": "observed",
+    "date": "1197-02-19",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G065",
+    "type": "clouded",
+    "date": "1201-11-28",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G066",
+    "type": "observed",
+    "date": "1209-07-04",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G075",
+    "type": "observed",
+    "date": "1228-12-28",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G076",
+    "type": "observed",
+    "date": "1230-05-14",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G077",
+    "type": "clouded",
+    "date": "1234-08-26",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G085",
+    "type": "observed",
+    "date": "1270-03-23",
+    "max_mag_grid": 0.1741,
+    "peak_at": [
+     42.5,
+     124.5
+    ],
+    "n_cells_visible": 116,
+    "n_cells": 260,
+    "visible_lat_range": [
+     38.5,
+     42.5
+    ],
+    "named_sites": {
+     "Kaesong": 0.0392,
+     "Ganghwa": 0.0328,
+     "Pyongyang": 0.0713,
+     "Uiju": 0.108,
+     "Hamhung": 0.0947,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G091",
+    "type": "predicted",
+    "date": "1283-01-30",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G092",
+    "type": "observed",
+    "date": "1286-05-25",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G102",
+    "type": "observed",
+    "date": "1304-06-04",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G107",
+    "type": "announced",
+    "date": "1320-02-10",
+    "max_mag_grid": 0.0994,
+    "peak_at": [
+     42.5,
+     124.5
+    ],
+    "n_cells_visible": 66,
+    "n_cells": 260,
+    "visible_lat_range": [
+     37.5,
+     42.5
+    ],
+    "named_sites": {
+     "Kaesong": 0.0378,
+     "Ganghwa": 0.036,
+     "Pyongyang": 0.0561,
+     "Uiju": 0.0787,
+     "Hamhung": 0.0476,
+     "Gyeongju": 0.0,
+     "Naju": 0.0042,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G109",
+    "type": "observed",
+    "date": "1322-12-09",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G116",
+    "type": "observed",
+    "date": "1350-11-30",
+    "max_mag_grid": 0.0659,
+    "peak_at": [
+     33.0,
+     124.5
+    ],
+    "n_cells_visible": 7,
+    "n_cells": 260,
+    "visible_lat_range": [
+     33.0,
+     33.5
+    ],
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.039
+    }
+   },
+   {
+    "rid": "G117",
+    "type": "announced",
+    "date": "1352-05-14",
+    "max_mag_grid": 0.1284,
+    "peak_at": [
+     42.5,
+     130.5
+    ],
+    "n_cells_visible": 58,
+    "n_cells": 260,
+    "visible_lat_range": [
+     40.0,
+     42.5
+    ],
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0159,
+     "Hamhung": 0.0383,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   },
+   {
+    "rid": "G118",
+    "type": "announced",
+    "date": "1353-09-28",
+    "max_mag_grid": 0.0,
+    "peak_at": null,
+    "n_cells_visible": 0,
+    "n_cells": 260,
+    "visible_lat_range": null,
+    "named_sites": {
+     "Kaesong": 0.0,
+     "Ganghwa": 0.0,
+     "Pyongyang": 0.0,
+     "Uiju": 0.0,
+     "Hamhung": 0.0,
+     "Gyeongju": 0.0,
+     "Naju": 0.0,
+     "Jeju": 0.0
+    }
+   }
+  ],
+  "observed_visible_somewhere": [
+   "G085",
+   "G116"
+  ]
+ },
+ "E_ganghwa_vs_kaesong_max_abs_diff_note": "computed for E-class records only",
+ "E_ganghwa_vs_kaesong_max_abs_diff": 0.0064
+}

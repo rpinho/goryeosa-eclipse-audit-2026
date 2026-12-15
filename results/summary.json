@@ -1,0 +1,605 @@
+{
+ "n_records": 135,
+ "by_type": {
+  "observed": 115,
+  "clouded": 12,
+  "failed": 4,
+  "predicted": 1,
+  "announced": 3
+ },
+ "class_by_type": {
+  "observed": {
+   "V": 93,
+   "D": 2,
+   "E": 18,
+   "N": 2
+  },
+  "clouded": {
+   "E": 5,
+   "V": 7
+  },
+  "failed": {
+   "E": 4
+  },
+  "predicted": {
+   "E": 1
+  },
+  "announced": {
+   "E": 3
+  }
+ },
+ "observed_classes_by_mmin": {
+  "0.00": {
+   "V": 94,
+   "D": 2,
+   "E": 17,
+   "N": 2
+  },
+  "0.05": {
+   "V": 93,
+   "D": 2,
+   "E": 18,
+   "N": 2
+  },
+  "0.15": {
+   "V": 88,
+   "D": 2,
+   "E": 23,
+   "N": 2
+  }
+ },
+ "observed_E_robust_1h": 15,
+ "copy_test": {
+  "E_matched": 5,
+  "E_total": 18,
+  "V_matched": 79,
+  "V_total": 84,
+  "E_matched_rids": [
+   "G075",
+   "G085",
+   "G102",
+   "G109",
+   "G116"
+  ],
+  "fisher_p_two_sided": 5.969767492384892e-09
+ },
+ "copy_test_by_era": {
+  "960-1259 Song/Jin": {
+   "E_matched": 1,
+   "E_total": 13,
+   "V_matched": 54,
+   "V_total": 56,
+   "E_matched_rids": [
+    "G075"
+   ],
+   "fisher_p_two_sided": 1.2985517281196267e-10
+  },
+  "1260-1367 Yuan": {
+   "E_matched": 4,
+   "E_total": 5,
+   "V_matched": 25,
+   "V_total": 28,
+   "E_matched_rids": [
+    "G085",
+    "G102",
+    "G109",
+    "G116"
+   ],
+   "fisher_p_two_sided": 0.499633431085044
+  }
+ },
+ "E_visible_at_cn_capital": 2,
+ "E_visible_at_cn_capital_rids": [
+  "G075",
+  "G085"
+ ],
+ "predicted_type": [
+  {
+   "rid": "G091",
+   "julian_date": "1283-01-30",
+   "cls": "E",
+   "text": "丙辰朔，日官奏曰：「日當食。"
+  }
+ ],
+ "E_records": [
+  {
+   "rid": "G020",
+   "king": "文宗",
+   "year": 13,
+   "month": 12,
+   "ganzhi": "辛酉",
+   "julian_date": "1060-01-06",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": -30.96,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Kaifeng",
+   "cn_match_src": "",
+   "global_margin_deg": 0.3659
+  },
+  {
+   "rid": "G025",
+   "king": "文宗",
+   "year": 30,
+   "month": 2,
+   "ganzhi": "丁亥",
+   "julian_date": "1076-03-08",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": -5.2,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Kaifeng",
+   "cn_match_src": "",
+   "global_margin_deg": 1.3992
+  },
+  {
+   "rid": "G026",
+   "king": "文宗",
+   "year": 33,
+   "month": 6,
+   "ganzhi": "丁酉",
+   "julian_date": "1079-07-01",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": -24.13,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Kaifeng",
+   "cn_match_src": "",
+   "global_margin_deg": 1.2046
+  },
+  {
+   "rid": "G031",
+   "king": "睿宗",
+   "year": 1,
+   "month": 12,
+   "ganzhi": "戊午",
+   "julian_date": "1106-12-27",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": 12.69,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Kaifeng",
+   "cn_match_src": "",
+   "global_margin_deg": 0.1557
+  },
+  {
+   "rid": "G040",
+   "king": "仁宗",
+   "year": 21,
+   "month": 1,
+   "ganzhi": "己丑",
+   "julian_date": "1143-01-18",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": -22.83,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Lin'an;Jin:Huining",
+   "cn_match_src": "",
+   "global_margin_deg": 0.1373
+  },
+  {
+   "rid": "G053",
+   "king": "毅宗",
+   "year": 24,
+   "month": 7,
+   "ganzhi": "己卯",
+   "julian_date": "1170-08-14",
+   "mag_any_horizon": 0.2019,
+   "sun_alt_at_max": -19.54,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Lin'an;Jin:Zhongdu",
+   "cn_match_src": "",
+   "global_margin_deg": 1.4874
+  },
+  {
+   "rid": "G058",
+   "king": "明宗",
+   "year": 14,
+   "month": 4,
+   "ganzhi": "己未",
+   "julian_date": "1184-05-12",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": -7.42,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Lin'an;Jin:Zhongdu",
+   "cn_match_src": "",
+   "global_margin_deg": 1.3307
+  },
+  {
+   "rid": "G059",
+   "king": "明宗",
+   "year": 15,
+   "month": 10,
+   "ganzhi": "庚戌",
+   "julian_date": "1185-10-25",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": 36.87,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Lin'an;Jin:Zhongdu",
+   "cn_match_src": "",
+   "global_margin_deg": 0.8593
+  },
+  {
+   "rid": "G060",
+   "king": "明宗",
+   "year": 17,
+   "month": 7,
+   "ganzhi": "己巳",
+   "julian_date": "1187-09-04",
+   "mag_any_horizon": 0.7049,
+   "sun_alt_at_max": -25.52,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Lin'an;Jin:Zhongdu",
+   "cn_match_src": "",
+   "global_margin_deg": 0.8446
+  },
+  {
+   "rid": "G063",
+   "king": "明宗",
+   "year": 27,
+   "month": 2,
+   "ganzhi": "乙巳",
+   "julian_date": "1197-02-19",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": -24.22,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Lin'an;Jin:Zhongdu",
+   "cn_match_src": "",
+   "global_margin_deg": 0.0773
+  },
+  {
+   "rid": "G066",
+   "king": "熙宗",
+   "year": 5,
+   "month": 6,
+   "ganzhi": "癸亥",
+   "julian_date": "1209-07-04",
+   "mag_any_horizon": 0.6556,
+   "sun_alt_at_max": -26.11,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Lin'an;Jin:Zhongdu",
+   "cn_match_src": "",
+   "global_margin_deg": 0.8994
+  },
+  {
+   "rid": "G075",
+   "king": "高宗",
+   "year": 15,
+   "month": 12,
+   "ganzhi": "庚子",
+   "julian_date": "1228-12-28",
+   "mag_any_horizon": 0.3919,
+   "sun_alt_at_max": -14.17,
+   "mag_band1h_max": 0.4949,
+   "mag_cn_capital": 0.3691,
+   "cn_capital": "Song:Lin'an;Jin:Kaifeng",
+   "cn_match_src": "jinshi:observed",
+   "global_margin_deg": 0.7911
+  },
+  {
+   "rid": "G076",
+   "king": "高宗",
+   "year": 17,
+   "month": 4,
+   "ganzhi": "壬戌",
+   "julian_date": "1230-05-14",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": 58.52,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Song:Lin'an;Jin:Kaifeng",
+   "cn_match_src": "",
+   "global_margin_deg": 0.6326
+  },
+  {
+   "rid": "G085",
+   "king": "元宗",
+   "year": 11,
+   "month": 3,
+   "ganzhi": "庚子",
+   "julian_date": "1270-03-23",
+   "mag_any_horizon": 0.0389,
+   "sun_alt_at_max": 20.19,
+   "mag_band1h_max": 0.088,
+   "mag_cn_capital": 0.1228,
+   "cn_capital": "Song:Lin'an;Yuan:Dadu",
+   "cn_match_src": "songshi:observed;yuanshi:observed",
+   "global_margin_deg": 0.6451
+  },
+  {
+   "rid": "G092",
+   "king": "忠烈王",
+   "year": 12,
+   "month": 5,
+   "ganzhi": "丁卯",
+   "julian_date": "1286-05-25",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": 21.72,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Yuan:Dadu",
+   "cn_match_src": "",
+   "global_margin_deg": 1.0747
+  },
+  {
+   "rid": "G102",
+   "king": "忠烈王",
+   "year": 30,
+   "month": 5,
+   "ganzhi": "壬子",
+   "julian_date": "1304-06-04",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": 44.51,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Yuan:Dadu",
+   "cn_match_src": "yuanshi:observed",
+   "global_margin_deg": 1.1498
+  },
+  {
+   "rid": "G109",
+   "king": "忠肅王",
+   "year": 9,
+   "month": 11,
+   "ganzhi": "甲午",
+   "julian_date": "1322-12-09",
+   "mag_any_horizon": 1.0052,
+   "sun_alt_at_max": -19.14,
+   "mag_band1h_max": 0.268,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Yuan:Dadu",
+   "cn_match_src": "yuanshi:observed",
+   "global_margin_deg": 1.084
+  },
+  {
+   "rid": "G116",
+   "king": "忠定王",
+   "year": 2,
+   "month": 11,
+   "ganzhi": "壬子",
+   "julian_date": "1350-11-30",
+   "mag_any_horizon": 0.0,
+   "sun_alt_at_max": -5.17,
+   "mag_band1h_max": 0.0,
+   "mag_cn_capital": 0.0,
+   "cn_capital": "Yuan:Dadu",
+   "cn_match_src": "yuanshi:observed",
+   "global_margin_deg": 1.3134
+  }
+ ],
+ "N_D_records": [
+  {
+   "rid": "G004",
+   "king": "顯宗",
+   "year": 10,
+   "month": 3,
+   "ganzhi": "壬午",
+   "julian_date": "1019-05-02",
+   "day_in_month": 25,
+   "month_offset": 0,
+   "cls": "D"
+  },
+  {
+   "rid": "G062",
+   "king": "明宗",
+   "year": 25,
+   "month": 1,
+   "ganzhi": "丙戌",
+   "julian_date": "1195-02-11",
+   "day_in_month": 30,
+   "month_offset": -1,
+   "cls": "N"
+  },
+  {
+   "rid": "G103",
+   "king": "忠烈王",
+   "year": 32,
+   "month": 3,
+   "ganzhi": "癸未",
+   "julian_date": "1306-04-26",
+   "day_in_month": 13,
+   "month_offset": 0,
+   "cls": "D"
+  },
+  {
+   "rid": "G120",
+   "king": "恭愍王",
+   "year": 6,
+   "month": 6,
+   "ganzhi": "甲辰",
+   "julian_date": "1357-06-18",
+   "day_in_month": 1,
+   "month_offset": 0,
+   "cls": "N"
+  }
+ ],
+ "total_marked": [
+  {
+   "rid": "G079",
+   "julian_date": "1245-07-25",
+   "mag_nominal": 0.967,
+   "mag_band3_min": 0.9664,
+   "cls": "V"
+  },
+  {
+   "rid": "G108",
+   "julian_date": "1321-06-26",
+   "mag_nominal": 0.9744,
+   "mag_band3_min": 0.9721,
+   "cls": "V"
+  },
+  {
+   "rid": "G123",
+   "julian_date": "1361-05-05",
+   "mag_nominal": 0.7757,
+   "mag_band3_min": 0.7741,
+   "cls": "V"
+  },
+  {
+   "rid": "G124",
+   "julian_date": "1366-08-07",
+   "mag_nominal": 0.9385,
+   "mag_band3_min": 0.9363,
+   "cls": "V"
+  },
+  {
+   "rid": "G134",
+   "julian_date": "1390-10-09",
+   "mag_nominal": 0.9865,
+   "mag_band3_min": 0.9835,
+   "cls": "V"
+  }
+ ],
+ "observed_E_reason": {
+  "outside_eclipse_zone": 13,
+  "sun_below_horizon": 5
+ },
+ "observed_by_century": {
+  "1000s": {
+   "V": 19,
+   "D": 1,
+   "E": 3
+  },
+  "1100s": {
+   "V": 25,
+   "E": 7,
+   "N": 1
+  },
+  "1200s": {
+   "E": 5,
+   "V": 25
+  },
+  "1300s": {
+   "V": 24,
+   "E": 3,
+   "D": 1,
+   "N": 1
+  }
+ },
+ "clouded_E": [
+  {
+   "rid": "G005",
+   "julian_date": "1019-10-01",
+   "mag_any_horizon": 0.0,
+   "mag_band3_max": 0.0,
+   "mag_band1h_max": 0.0,
+   "text": "甲寅朔，太史奏：「日食，陰雲不見。"
+  },
+  {
+   "rid": "G014",
+   "julian_date": "1045-04-20",
+   "mag_any_horizon": 0.0254,
+   "mag_band3_max": 0.0264,
+   "mag_band1h_max": 0.0915,
+   "text": "丁亥朔，太史奏：「日當食，陰雲不見。"
+  },
+  {
+   "rid": "G032",
+   "julian_date": "1113-03-19",
+   "mag_any_horizon": 0.0,
+   "mag_band3_max": 0.0,
+   "mag_band1h_max": 0.1644,
+   "text": "壬子朔，太史奏：「日當食，密雲不見。"
+  },
+  {
+   "rid": "G065",
+   "julian_date": "1201-11-28",
+   "mag_any_horizon": 0.4776,
+   "mag_band3_max": 0.0,
+   "mag_band1h_max": 0.0,
+   "text": "戊申朔，日食，隱不見。"
+  },
+  {
+   "rid": "G077",
+   "julian_date": "1234-08-26",
+   "mag_any_horizon": 0.0,
+   "mag_band3_max": 0.0,
+   "mag_band1h_max": 0.0,
+   "text": "丁卯，日食，密雲不見。"
+  }
+ ],
+ "misdate_candidates_exploratory": [
+  {
+   "rid": "G004",
+   "record": "顯宗 10/3 壬午",
+   "resolved": "1019-05-02",
+   "cls": "D",
+   "candidates": [
+    {
+     "date": "1019-04-08",
+     "ganzhi": "戊午",
+     "goryeo_month": [
+      1019,
+      3,
+      0
+     ],
+     "mag": 0.386,
+     "kind": "same month, one-character ganzhi change"
+    }
+   ]
+  },
+  {
+   "rid": "G062",
+   "record": "明宗 25/1 丙戌",
+   "resolved": "1195-02-11",
+   "cls": "N",
+   "candidates": [
+    {
+     "date": "1195-04-12",
+     "ganzhi": "丙戌",
+     "goryeo_month": [
+      1195,
+      3,
+      0
+     ],
+     "mag": 0.425,
+     "kind": "same ganzhi"
+    }
+   ]
+  },
+  {
+   "rid": "G103",
+   "record": "忠烈王 32/3 癸未",
+   "resolved": "1306-04-26",
+   "cls": "D",
+   "candidates": [
+    {
+     "date": "1306-04-14",
+     "ganzhi": "辛未",
+     "goryeo_month": [
+      1306,
+      3,
+      0
+     ],
+     "mag": 0.395,
+     "kind": "same month, one-character ganzhi change"
+    }
+   ]
+  },
+  {
+   "rid": "G120",
+   "record": "恭愍王 6/6 甲辰",
+   "resolved": "1357-06-18",
+   "cls": "N",
+   "candidates": [
+    {
+     "date": "1358-07-07",
+     "ganzhi": "戊辰",
+     "goryeo_month": [
+      1358,
+      6,
+      0
+     ],
+     "mag": 0.534,
+     "kind": "same month, one-character ganzhi change"
+    }
+   ]
+  }
+ ]
+}

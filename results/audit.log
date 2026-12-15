@@ -1,0 +1,202 @@
+G001 1012-08-20 observed V 0.5125 songshi:observed
+G002 1014-01-04 observed V 0.2904 songshi:observed
+G003 1015-06-19 observed V 0.5905 songshi:observed
+G004 1019-05-02 observed D None 
+G005 1019-10-01 clouded E 0.0 
+G006 1021-08-11 observed V 0.8845 songshi:observed
+G007 1024-06-09 failed E 0.0 songshi:failed
+G008 1024-12-04 failed E 0.0 
+G009 1025-11-23 failed E 0.0 
+G010 1026-11-12 observed V 0.8179 songshi:observed
+G011 1029-09-11 observed V 0.6423 songshi:observed
+G012 1040-02-15 observed V 0.7642 songshi:observed
+G013 1043-06-10 observed V 0.3528 songshi:observed
+G014 1045-04-20 clouded E 0.0254 songshi:clouded
+G015 1046-04-09 observed V 0.5265 songshi:observed
+G016 1047-03-29 observed V 0.1333 
+G017 1049-02-05 observed V 0.0923 songshi:observed
+G018 1053-11-13 observed V 0.5914 songshi:observed
+G019 1059-02-15 observed V 0.2286 songshi:observed
+G020 1060-01-06 observed E 0.0 
+G021 1068-02-06 observed V 0.6698 songshi:observed
+G022 1069-07-21 observed V 0.8378 songshi:clouded
+G023 1073-05-10 observed V 0.8923 songshi:clouded
+G024 1075-09-13 observed V 0.6815 songshi:clouded
+G025 1076-03-08 observed E 0.0 
+G026 1079-07-01 observed E 0.0 
+G027 1080-12-14 observed V 0.8734 songshi:observed
+G028 1091-05-21 observed V 0.2362 songshi:observed
+G029 1100-05-11 observed V 0.2289 songshi:observed
+G030 1101-04-30 observed V 0.4422 songshi:clouded
+G031 1106-12-27 observed E 0.0 
+G032 1113-03-19 clouded E 0.0 songshi:observed
+G033 1115-07-23 observed V 0.8382 songshi:observed
+G034 1118-05-23 observed V 0.4666 songshi:observed
+G035 1120-10-24 observed V 0.826 jinshi:observed
+G036 1122-03-10 observed V 0.7177 jinshi:observed
+G037 1123-08-23 observed V 0.4081 songshi:clouded;jinshi:observed
+G038 1129-10-15 observed V 0.655 songshi:observed;jinshi:observed
+G039 1135-01-16 clouded V 0.9329 songshi:observed;jinshi:observed
+G040 1143-01-18 observed E 0.0 
+G041 1144-01-07 failed E 0.0 songshi:clouded;jinshi:observed
+G042 1145-06-22 observed V 0.9237 songshi:observed;jinshi:observed
+G043 1149-04-10 observed V 0.5261 songshi:clouded;jinshi:observed
+G044 1154-06-13 observed V 0.1525 songshi:clouded;jinshi:observed
+G045 1155-06-02 observed V 0.4836 songshi:clouded;jinshi:observed
+G046 1158-04-01 observed V 0.5582 songshi:clouded;jinshi:clouded
+G047 1160-09-02 observed V 0.7413 songshi:observed;jinshi:observed
+G048 1162-01-17 observed V 0.65 songshi:observed;jinshi:observed
+G049 1163-07-03 observed V 0.4681 songshi:observed;jinshi:observed
+G050 1164-06-21 observed V 0.1923 songshi:clouded;jinshi:observed
+G051 1167-04-21 observed V 0.2209 jinshi:observed
+G052 1169-08-24 observed V 0.5244 songshi:clouded;jinshi:clouded
+G053 1170-08-14 observed E 0.0 
+G054 1173-06-12 observed V 0.8845 songshi:clouded;jinshi:observed
+G055 1174-11-26 observed V 0.9176 songshi:clouded;jinshi:observed
+G056 1176-04-11 observed V 0.2741 songshi:clouded;jinshi:observed
+G057 1183-11-17 observed V 0.9665 songshi:observed
+G058 1184-05-12 observed E 0.0 
+G059 1185-10-25 observed E 0.0 
+G060 1187-09-04 observed E 0.0 
+G061 1189-02-17 observed V 0.8253 songshi:clouded;jinshi:observed
+G062 1195-02-11 observed N 0.0 
+G063 1197-02-19 observed E 0.0 
+G064 1198-02-08 observed V 0.8098 songshi:clouded;jinshi:clouded
+G065 1201-11-28 clouded E 0.0 
+G066 1209-07-04 observed E 0.0 
+G067 1210-12-18 observed V 0.6542 
+G068 1214-10-05 observed V 0.6749 songshi:observed;jinshi:observed
+G069 1216-02-19 observed V 0.3115 songshi:observed;jinshi:observed
+G070 1217-08-04 observed V 0.39 songshi:observed;jinshi:observed
+G071 1218-07-24 observed V 0.2415 songshi:observed;jinshi:observed
+G072 1221-05-23 observed V 0.6864 songshi:observed;jinshi:observed
+G073 1223-09-26 observed V 0.6514 songshi:observed;jinshi:observed
+G074 1227-07-15 clouded V 0.2572 songshi:observed
+G075 1228-12-28 observed E 0.0 jinshi:observed
+G076 1230-05-14 observed E 0.0 
+G077 1234-08-26 clouded E 0.0 
+G078 1243-03-22 observed V 0.8826 songshi:observed
+G079 1245-07-25 observed V 0.967 songshi:observed
+G080 1246-01-19 observed V 0.3532 songshi:observed
+G081 1249-05-14 observed V 0.8132 songshi:observed
+G082 1252-03-12 observed V 0.974 songshi:observed
+G083 1260-04-12 observed V 0.3677 songshi:observed
+G084 1268-11-06 observed V 0.4073 songshi:observed;yuanshi:observed
+G085 1270-03-23 observed E 0.0389 songshi:observed;yuanshi:observed
+G086 1271-09-06 observed V 0.1572 songshi:observed;yuanshi:observed
+G087 1272-08-25 observed V 0.5 songshi:observed;yuanshi:observed
+G088 1275-06-25 observed V 0.8277 songshi:observed;yuanshi:observed
+G089 1277-10-28 observed V 0.9693 yuanshi:observed
+G090 1282-08-05 observed V 0.6233 yuanshi:observed
+G091 1283-01-30 predicted E 0.0 
+G092 1286-05-25 observed E 0.0 
+G093 1287-11-07 clouded V 0.3305 yuanshi:observed
+G094 1289-03-23 observed V 0.0493 yuanshi:observed
+G095 1290-09-05 observed V 0.5122 yuanshi:observed
+G096 1292-01-21 observed V 0.8332 yuanshi:observed
+G097 1294-06-25 observed V 0.1425 yuanshi:observed
+G098 1297-04-23 observed V 0.3609 
+G099 1299-08-27 observed V 0.1519 yuanshi:observed
+G100 1302-06-26 clouded V 0.0696 yuanshi:observed
+G101 1303-06-16 observed V 0.8921 yuanshi:observed
+G102 1304-06-04 observed E 0.0 yuanshi:observed
+G103 1306-04-26 observed D None 
+G104 1312-07-05 observed V 0.6352 yuanshi:observed
+G105 1315-05-04 observed V 0.7232 yuanshi:observed
+G106 1319-02-21 observed V 0.5746 yuanshi:observed
+G107 1320-02-10 announced E 0.0359 yuanshi:observed
+G108 1321-06-26 observed V 0.9744 yuanshi:observed
+G109 1322-12-09 observed E 0.0 yuanshi:observed
+G110 1329-07-27 observed V 0.314 yuanshi:observed
+G111 1331-11-30 observed V 0.4128 yuanshi:observed
+G112 1343-04-25 observed V 0.5574 yuanshi:observed
+G113 1344-10-07 observed V 0.2651 yuanshi:observed
+G114 1346-02-22 observed V 0.4692 
+G115 1347-02-11 observed V 0.1842 
+G116 1350-11-30 observed E 0.0 yuanshi:observed
+G117 1352-05-14 announced E 0.0 
+G118 1353-09-28 announced E 0.0 yuanshi:observed
+G119 1354-03-25 observed V 0.3434 yuanshi:observed
+G120 1357-06-18 observed N 0.0 
+G121 1358-07-07 observed V 0.5328 yuanshi:observed
+G122 1358-12-31 clouded V 0.2206 yuanshi:observed
+G123 1361-05-05 observed V 0.7757 yuanshi:observed
+G124 1366-08-07 observed V 0.9385 yuanshi:observed
+G125 1367-12-22 clouded V 0.7699 yuanshi:observed
+G126 1369-06-05 observed V 0.7922 
+G127 1373-03-25 observed V 0.3674 
+G128 1374-03-14 observed V 0.2697 
+G129 1375-07-29 observed V 0.1212 
+G130 1377-12-31 observed V 0.5201 
+G131 1381-10-18 observed V 0.483 
+G132 1386-12-22 clouded V 0.1661 
+G133 1388-06-05 observed V 0.6533 
+G134 1390-10-09 observed V 0.9865 
+G135 1391-04-05 observed V 0.4171 
+{
+ "n_records": 135,
+ "by_type": {
+  "observed": 115,
+  "clouded": 12,
+  "failed": 4,
+  "predicted": 1,
+  "announced": 3
+ },
+ "class_by_type": {
+  "observed": {
+   "V": 93,
+   "D": 2,
+   "E": 18,
+   "N": 2
+  },
+  "clouded": {
+   "E": 5,
+   "V": 7
+  },
+  "failed": {
+   "E": 4
+  },
+  "predicted": {
+   "E": 1
+  },
+  "announced": {
+   "E": 3
+  }
+ },
+ "observed_classes_by_mmin": {
+  "0.00": {
+   "V": 94,
+   "D": 2,
+   "E": 17,
+   "N": 2
+  },
+  "0.05": {
+   "V": 93,
+   "D": 2,
+   "E": 18,
+   "N": 2
+  },
+  "0.15": {
+   "V": 88,
+   "D": 2,
+   "E": 23,
+   "N": 2
+  }
+ },
+ "observed_E_robust_1h": 15,
+ "copy_test": {
+  "E_matched": 5,
+  "E_total": 18,
+  "V_matched": 79,
+  "V_total": 84,
+  "E_matched_rids": [
+   "G075",
+   "G085",
+   "G102",
+   "G109",
+   "G116"
+  ],
+  "fisher_p_two_sided": 5.969767492384892e-09
+ },
+ "E_visible_at_cn_capital": 2
+}

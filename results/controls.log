@@ -1,0 +1,19 @@
+{'case': 'Assyria 763 BC Jun 15 (Assur)', 'mag_nominal': 0.9498, 'mag_band3_max': 0.9702, 'sigma': 273.5, 'need': 0.95, 'required': True, 'passed': False}
+{'case': 'Babylon 136 BC Apr 15', 'mag_nominal': 1.0105, 'mag_band3_max': 1.0243, 'sigma': 103.5, 'need': 0.99, 'required': True, 'passed': True}
+{'case': 'Lu 709 BC Jul 17 (Qufu, disputed)', 'mag_nominal': 0.9935, 'mag_band3_max': 1.0253, 'sigma': 173.7, 'need': 0.99, 'required': False, 'passed': True}
+0 5875 0 0
+500 5875 92 15
+1000 5875 185 32
+1500 5875 279 47
+2000 5875 376 65
+2500 5875 479 78
+3000 5875 580 89
+3500 5875 683 106
+4000 5875 785 118
+4500 5875 884 132
+5000 5875 979 149
+5500 5875 1072 164
+{'n': 2260, 'visible': 59, 'rate': 0.026106194690265486, 'base_rate': 0.02995744680851064, 'z': -1.074010131716682, 'passed': True}
+{'n': 575, 'visible': 3, 'passed': False}
+{'n': 565, 'visible': 0, 'passed': True}
+{'checked': 133, 'disagreements': [], 'passed': True}

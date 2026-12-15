@@ -1,0 +1,187 @@
+{
+ "n_eclipses": 870,
+ "1012-1259 Song/Jin": {
+  "eclipses": 616,
+  "visible_both": 77,
+  "cn_list_rate_visible_both": 0.948051948051948,
+  "invisible_both": 520,
+  "cn_list_rate_invisible_both": 0.04807692307692308,
+  "all_types__uniform": {
+   "N_invisible_both": 520,
+   "K_in_cn_list": 25,
+   "n_in_goryeosa": 21,
+   "shared": 4,
+   "expected_shared": 1.01,
+   "p_ge_shared": 0.014314291563207333,
+   "shared_rids": [
+    "G007",
+    "G014",
+    "G032",
+    "G041"
+   ]
+  },
+  "observed_only__uniform": {
+   "N_invisible_both": 520,
+   "K_in_cn_list": 25,
+   "n_in_goryeosa": 12,
+   "shared": 0,
+   "expected_shared": 0.577,
+   "p_ge_shared": 1.0,
+   "shared_rids": []
+  },
+  "prediction_types__uniform": {
+   "N_invisible_both": 520,
+   "K_in_cn_list": 25,
+   "n_in_goryeosa": 9,
+   "shared": 4,
+   "expected_shared": 0.433,
+   "p_ge_shared": 0.0004485166457071019,
+   "shared_rids": [
+    "G007",
+    "G014",
+    "G032",
+    "G041"
+   ]
+  },
+  "all_types__north_only": {
+   "N_invisible_both": 228,
+   "K_in_cn_list": 18,
+   "n_in_goryeosa": 14,
+   "shared": 4,
+   "expected_shared": 1.105,
+   "p_ge_shared": 0.01666978691599914,
+   "shared_rids": [
+    "G007",
+    "G014",
+    "G032",
+    "G041"
+   ]
+  },
+  "observed_only__north_only": {
+   "N_invisible_both": 228,
+   "K_in_cn_list": 18,
+   "n_in_goryeosa": 8,
+   "shared": 0,
+   "expected_shared": 0.632,
+   "p_ge_shared": 1.0,
+   "shared_rids": []
+  },
+  "prediction_types__north_only": {
+   "N_invisible_both": 228,
+   "K_in_cn_list": 18,
+   "n_in_goryeosa": 6,
+   "shared": 4,
+   "expected_shared": 0.474,
+   "p_ge_shared": 0.00037773333079261763,
+   "shared_rids": [
+    "G007",
+    "G014",
+    "G032",
+    "G041"
+   ]
+  }
+ },
+ "1260-1367 Yuan": {
+  "eclipses": 254,
+  "visible_both": 35,
+  "cn_list_rate_visible_both": 0.9142857142857143,
+  "invisible_both": 206,
+  "cn_list_rate_invisible_both": 0.02912621359223301,
+  "all_types__uniform": {
+   "N_invisible_both": 206,
+   "K_in_cn_list": 6,
+   "n_in_goryeosa": 7,
+   "shared": 4,
+   "expected_shared": 0.204,
+   "p_ge_shared": 7.034328150897751e-06,
+   "shared_rids": [
+    "G102",
+    "G109",
+    "G116",
+    "G118"
+   ]
+  },
+  "observed_only__uniform": {
+   "N_invisible_both": 206,
+   "K_in_cn_list": 6,
+   "n_in_goryeosa": 4,
+   "shared": 3,
+   "expected_shared": 0.117,
+   "p_ge_shared": 5.509973429302477e-05,
+   "shared_rids": [
+    "G102",
+    "G109",
+    "G116"
+   ]
+  },
+  "prediction_types__uniform": {
+   "N_invisible_both": 206,
+   "K_in_cn_list": 6,
+   "n_in_goryeosa": 3,
+   "shared": 1,
+   "expected_shared": 0.087,
+   "p_ge_shared": 0.08526138373890878,
+   "shared_rids": [
+    "G118"
+   ]
+  },
+  "all_types__north_only": {
+   "N_invisible_both": 84,
+   "K_in_cn_list": 4,
+   "n_in_goryeosa": 5,
+   "shared": 3,
+   "expected_shared": 0.238,
+   "p_ge_shared": 0.0004120236268340883,
+   "shared_rids": [
+    "G109",
+    "G116",
+    "G118"
+   ]
+  },
+  "observed_only__north_only": {
+   "N_invisible_both": 84,
+   "K_in_cn_list": 4,
+   "n_in_goryeosa": 2,
+   "shared": 2,
+   "expected_shared": 0.095,
+   "p_ge_shared": 0.0017211703958691911,
+   "shared_rids": [
+    "G109",
+    "G116"
+   ]
+  },
+  "prediction_types__north_only": {
+   "N_invisible_both": 84,
+   "K_in_cn_list": 4,
+   "n_in_goryeosa": 3,
+   "shared": 1,
+   "expected_shared": 0.143,
+   "p_ge_shared": 0.1377356114352882,
+   "shared_rids": [
+    "G118"
+   ]
+  }
+ },
+ "contrast_plain_yuan_vs_songjin": {
+  "yuan": [
+   3,
+   4
+  ],
+  "songjin": [
+   0,
+   12
+  ],
+  "fisher_p": 0.007142857142857142
+ },
+ "contrast_songjin_prediction_vs_plain": {
+  "prediction": [
+   4,
+   9
+  ],
+  "plain": [
+   0,
+   12
+  ],
+  "fisher_p": 0.021052631578947368
+ }
+}

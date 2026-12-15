@@ -1,0 +1,62 @@
+{
+ "P1": [
+  {
+   "case": "Assyria 763 BC Jun 15 (Assur)",
+   "mag_nominal": 0.9498,
+   "mag_band3_max": 0.9702,
+   "sigma": 273.5,
+   "need": 0.95,
+   "required": true,
+   "passed": false
+  },
+  {
+   "case": "Babylon 136 BC Apr 15",
+   "mag_nominal": 1.0105,
+   "mag_band3_max": 1.0243,
+   "sigma": 103.5,
+   "need": 0.99,
+   "required": true,
+   "passed": true
+  },
+  {
+   "case": "Lu 709 BC Jul 17 (Qufu, disputed)",
+   "mag_nominal": 0.9935,
+   "mag_band3_max": 1.0253,
+   "sigma": 173.7,
+   "need": 0.99,
+   "required": false,
+   "passed": true
+  }
+ ],
+ "P1_pass": false,
+ "base": {
+  "new_moons": 5875,
+  "global_eclipses": 1141,
+  "visible_kaesong": 176,
+  "rate": 0.02995744680851064,
+  "global_rate": 0.1942127659574468
+ },
+ "N1": {
+  "n": 2260,
+  "visible": 59,
+  "rate": 0.026106194690265486,
+  "base_rate": 0.02995744680851064,
+  "z": -1.074010131716682,
+  "passed": true
+ },
+ "N2": {
+  "n": 575,
+  "visible": 3,
+  "passed": false
+ },
+ "P3": {
+  "checked": 133,
+  "disagreements": [],
+  "passed": true
+ },
+ "N2_amended": {
+  "n": 565,
+  "visible": 0,
+  "passed": true
+ }
+}

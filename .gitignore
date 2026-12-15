@@ -1,0 +1,7 @@
+.venv/
+data/*.bsp
+__pycache__/
+.pytest_cache/
+data/hmnao_a_2021.*
+data/5MCSEcatalog.txt
+independent_check/.venv/

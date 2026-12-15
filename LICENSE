@@ -1,0 +1,13 @@
+Copyright (c) 2026 Ricardo Pinho
+
+The original code, text, figures and derived tables in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Third-party material keeps its own licence:
+- data/raw/*.json are Chinese Wikisource page revisions (zh.wikisource.org), CC BY-SA 4.0,
+  https://creativecommons.org/licenses/by-sa/4.0/. The classical texts themselves (高麗史, 宋史, 金史, 元史) are in the
+  public domain. Quoted record text in results/ (goryeosa_records.csv, goryeosa_audit.csv, chinese_records.json) comes
+  from those pages and is shared under CC BY-SA 4.0 as well.
+- Calendar tables come from the sanmiao package (D. P. Morgan, MIT licence), installed from PyPI, not bundled.
+- JPL ephemerides, the IERS/HMNAO Delta-T table and the NASA Five Millennium Canon are downloaded by fetch_data.sh,
+  not bundled.

@@ -1,0 +1,21 @@
+{
+ "763BC_nominal": {
+  "Assur": 0.9498,
+  "Nineveh": 0.979,
+  "Kalhu": 0.9696,
+  "Guzana": 1.0121
+ },
+ "1358_jeolla": {
+  "Kaesong": 0.2211,
+  "Jeonju": 0.2546,
+  "Naju": 0.2657
+ },
+ "1322_kaesong_night": {
+  "mag_ignoring_horizon": 1.0052,
+  "sun_alt_deg": -19.1,
+  "local_mean_time_h": 18.4
+ },
+ "E_ganghwa_vs_kaesong_max_abs_diff_note": "computed for E-class records only",
+ "E_ganghwa_vs_kaesong_max_abs_diff": 0.0064
+}
+observed E visible somewhere on grid: ['G085', 'G116']

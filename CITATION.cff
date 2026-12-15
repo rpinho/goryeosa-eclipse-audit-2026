@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Goryeo's eclipses that nobody in Kaesong could have seen: an open audit of the solar eclipses in the Goryeosa (高麗史 卷47) against DE441 and the Stephenson-Morrison-Hohenkerk Delta-T"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+date-released: 2026-12-15
+version: "1.0"
+repository-code: "https://github.com/rpinho/goryeosa-eclipse-audit-2026"
+keywords: [solar eclipses, Goryeosa, Korean history, historical astronomy, Delta-T, eclipse prediction, Xuanming calendar, Yuan dynasty, reproducibility]
