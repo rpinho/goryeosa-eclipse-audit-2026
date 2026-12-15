@@ -3,7 +3,7 @@
 Facts any announcement may use. Nothing else. Nothing is posted on X or other social media without Ricardo's approval.
 
 - Repo: https://github.com/rpinho/goryeosa-eclipse-audit-2026
-- DOI: (filled in after deposit)
+- DOI: 10.5281/zenodo.25245090 (concept; v1.0 is 10.5281/zenodo.25245091)
 - What: the 135 dated solar-eclipse entries in the Goryeosa (高麗史 卷47, compiled 1451; Goryeo, 1012-1391) checked
   against the sky over Kaesong with JPL DE441 and the Stephenson-Morrison-Hohenkerk Delta-T, ±3σ band.
 - 18 of 115 plain "日食" entries could not have been seen from Kaesong; 15 of the 18 even with ±1 h Delta-T error.

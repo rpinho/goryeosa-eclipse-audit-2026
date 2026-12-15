@@ -1,5 +1,7 @@
 # Which eclipses in the Goryeosa could nobody in Kaesong have seen?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25245090.svg)](https://doi.org/10.5281/zenodo.25245090)
+
 The question: the Goryeosa (高麗史, 卷47, compiled 1451) lists the solar eclipses of the Goryeo kingdom, 1012–1391. Which
 of them don't match the sky that was actually visible from the capital, Kaesong, on that date? And what do the misfits
 say: misdated records, a wrong Delta-T, or predictions copied from somewhere else?

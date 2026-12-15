@@ -8,5 +8,6 @@ authors:
 license: CC-BY-4.0
 date-released: 2026-12-15
 version: "1.0"
+doi: "10.5281/zenodo.25245090"
 repository-code: "https://github.com/rpinho/goryeosa-eclipse-audit-2026"
 keywords: [solar eclipses, Goryeosa, Korean history, historical astronomy, Delta-T, eclipse prediction, Xuanming calendar, Yuan dynasty, reproducibility]
